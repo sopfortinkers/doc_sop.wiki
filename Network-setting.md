@@ -2,6 +2,7 @@ RJ45 USB網卡安裝與設定
 
 
 1) 開啟裝置管理員，確認是哪一個裝置
+![device manager](https://github.com/sopfortinkers/doc_sop/blob/master/image/01_pc_usb_network_adapter/1_device_manager.png)
 
 
 2) 網路介面卡選取對應裝置，按下滑鼠右鍵並選擇內容
