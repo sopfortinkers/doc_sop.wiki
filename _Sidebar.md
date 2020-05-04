@@ -12,7 +12,7 @@
 * [常用設定]()
 
 ## 除錯
-* [putty]()
+* [putty](https://github.com/sopfortinkers/doc_sop/wiki/putty)
 * [device]()
 * [error code](https://github.com/sopfortinkers/doc_sop/wiki/error-code)
 
