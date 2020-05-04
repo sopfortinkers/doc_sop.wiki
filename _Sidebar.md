@@ -1,5 +1,5 @@
 ## 環境設定
-* [網路]()
+* [網路](https://github.com/sopfortinkers/doc_sop/wiki/network_setting)
 * [Python]()
 * [ADB]()
 * [Drivers]()
