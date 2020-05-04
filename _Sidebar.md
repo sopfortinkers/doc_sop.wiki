@@ -2,6 +2,7 @@
 * [PC端網路設定](https://github.com/sopfortinkers/doc_sop/wiki/Network-setting)
 * [Python安裝](https://github.com/sopfortinkers/doc_sop/wiki/Python-install)
 * [ADB安裝](https://github.com/sopfortinkers/doc_sop/wiki/adb-&-fastboot-setting)
+* [flash sdcard]
 * [Drivers安裝]()
 
 ## 測試
