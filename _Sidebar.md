@@ -14,7 +14,7 @@
 ## 除錯
 * [putty]()
 * [device]()
-* [error code]()
+* [error code](https://github.com/sopfortinkers/doc_sop/wiki/error-code)
 
 ## 其他
 * [Change Log]()
