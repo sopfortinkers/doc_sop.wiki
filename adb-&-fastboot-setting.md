@@ -3,6 +3,7 @@
 下載Google platform tools:<br>
 https://developer.android.com/studio/releases/platform-tools
 <br>
+<br>
 
 目前版本為platform-tools_r30.0.0-windows.zip，將其解壓縮後加入系統環境變數
 <br>
