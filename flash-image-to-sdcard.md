@@ -19,11 +19,19 @@ https://www.balena.io/etcher/<br>
 <br>
 
 3. 點擊Flash開始燒入
+![](https://github.com/sopfortinkers/doc_sop/blob/master/image/06_sdcard_flash/3_flashing.PNG)
 <br>
 <br>
 <br>
 
-4. 燒入完成會顯示Success or Fail
+4. 驗證燒熱
+![](https://github.com/sopfortinkers/doc_sop/blob/master/image/06_sdcard_flash/4_validating.PNG)
+<br>
+<br>
+<br>
+
+5. 燒入完成會顯示Successful or Fail
+![](https://github.com/sopfortinkers/doc_sop/blob/master/image/06_sdcard_flash/5_flash_finish.PNG)
 <br>
 <br>
 <br>
