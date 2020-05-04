@@ -7,3 +7,22 @@ python: python 3.6 64bit
 Python下載:
 https://www.python.org/downloads/release/python-360/
 https://www.python.org/ftp/python/3.6.0/python-3.6.0-amd64.exe
+
+安裝前請點選"Add Python 3.6 to PATH"，接著點下Install NOW自動安裝
+![python install ui](https://github.com/sopfortinkers/doc_sop/blob/master/image/02_python_install/1_python_install_ui.png)
+<br>
+<br>
+<br>
+
+安裝完成後，PC端開啟cmd輸入指令 "python --version" 確認是否安裝成功
+![python version check](https://github.com/sopfortinkers/doc_sop/blob/master/image/02_python_install/2_python_check_version.png)
+<br>
+<br>
+<br>
+
+Python套件安裝，PC需要安裝對應套件後才能夠測試。PC請確認有對外網路<br>
+PC端開啟cmd並輸入以下指令來安裝套件<br>
+python -m pip install --upgrade pip
+pip install -r python_requirements.txt
+
+
