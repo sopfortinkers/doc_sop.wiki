@@ -8,7 +8,7 @@
 ## 測試
 * [Tinker_Edge_T]()
 * [Tinker_Edge_R]()
-* [Tinker_Board_S]()
+* [Tinker_Board_S](https://github.com/sopfortinkers/doc_sop/wiki/tinker-board-s)
 * [PE100A]()
 * [常用設定]()
 
