@@ -9,6 +9,7 @@
 * [Tinker_Edge_R]()
 * [Tinker_Board_S]()
 * [PE100A]()
+* [常用設定]()
 
 ## 除錯
 * [putty]()
