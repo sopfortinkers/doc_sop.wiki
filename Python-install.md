@@ -33,12 +33,14 @@ pip install -r python_requirements.txt
 <br>
 <br>
 <br>
-CSC only:
-wkhtmltox-0.12.5-1.msvc2015-win64.exe<br>
-點兩下安裝，only:
-wkhtmltox-0.12.5-1.msvc2015-win64.exe<br>
+
+
+CSC only:<br>
+[wkhtmltox-0.12.5-1.msvc2015-win64.exe](https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.5/wkhtmltox-0.12.5-1.msvc2015-win64.exe)<br>
+<br>
+點兩下自動安裝，並將wkhtmltopdf目錄下的bin路徑加入到環境變數中<br>
 此套件為python create pdf package，提供CSC產生測試report
-點兩下安裝，並將wkhtmltopdf目錄下的bin路徑加入到環境變數中<br>
+<br>
 <br>
 <br>
 
