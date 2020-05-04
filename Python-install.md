@@ -1,13 +1,17 @@
 ## Python install
 
-PC端測試環境:
+PC端測試環境:<br>
 OS: Windows 10 64bit
 python: python 3.6 64bit
-
-Python下載:
 <br>
+<br>
+
+Python下載:<br>
 https://www.python.org/downloads/release/python-360/
 https://www.python.org/ftp/python/3.6.0/python-3.6.0-amd64.exe
+<br>
+<br>
+<br>
 
 安裝前請點選"Add Python 3.6 to PATH"，接著點下Install NOW自動安裝
 ![python install ui](https://github.com/sopfortinkers/doc_sop/blob/master/image/02_python_install/1_python_install_ui.png)
