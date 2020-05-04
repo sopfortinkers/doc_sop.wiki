@@ -30,5 +30,8 @@ Python套件安裝，PC需要安裝對應套件後才能夠測試。PC請確認�
 PC端開啟cmd並輸入以下指令來安裝套件<br>
 python -m pip install --upgrade pip
 pip install -r python_requirements.txt
+<br>
+<br>
+<br>
 
 
