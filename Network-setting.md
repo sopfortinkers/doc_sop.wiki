@@ -14,15 +14,18 @@ RJ45 USB網卡安裝與設定
 
 
 4. 將此USB網卡的IP設定為192.168.100.101
-![](https://github.com/sopfortinkers/doc_sop/blob/master/image/01_pc_usb_network_adapter/4_ip_setting.png)
+![ip]
+(https://github.com/sopfortinkers/doc_sop/blob/master/image/01_pc_usb_network_adapter/4_ip_setting.png)
 
 
 5. PC端開啟cmd確認是否有設定此USB網卡成功，可透過ipconfig查看是否有192.168.100.101
-![](https://github.com/sopfortinkers/doc_sop/blob/master/image/01_pc_usb_network_adapter/5_ipconfig.png)
+![ipconfig]
+(https://github.com/sopfortinkers/doc_sop/blob/master/image/01_pc_usb_network_adapter/5_ipconfig.png)
 
 
 6. PC端設定好之後，可以透過此USB網卡與device溝通，PC端使用cmd ping指令來檢查設置
-![ping device](https://github.com/sopfortinkers/doc_sop/blob/master/image/01_pc_usb_network_adapter/6_ping_device.png)
+![ping device]
+(https://github.com/sopfortinkers/doc_sop/blob/master/image/01_pc_usb_network_adapter/6_ping_device.png)
 
 
 PS: 若USB網卡driver沒有被自動安裝，請自行找對應廠商提供driver
