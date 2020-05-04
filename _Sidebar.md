@@ -1,8 +1,8 @@
 ## 環境設定
-* [網路](https://github.com/sopfortinkers/doc_sop/wiki/Network-setting)
-* [Python]()
-* [ADB]()
-* [Drivers]()
+* [PC端網路設定](https://github.com/sopfortinkers/doc_sop/wiki/Network-setting)
+* [Python安裝]()
+* [ADB安裝]()
+* [Drivers安裝]()
 
 ## 測試
 * [Tinker_Edge_T]()
