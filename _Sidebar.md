@@ -7,7 +7,7 @@
 ## 測試
 * [Tinker_Edge_T]()
 * [Tinker_Edge_R]()
-* [Tinker_board_S]()
+* [Tinker_Board_S]()
 * [PE100A]()
 
 ## 除錯
