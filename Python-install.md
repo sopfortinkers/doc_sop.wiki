@@ -44,4 +44,8 @@ CSC only:<br>
 <br>
 <br>
 
+若要透過網路安裝，可將套件寫入 requirment.txt，以下面指令安裝<br>
+pip install -r requirement.txt<br>
+<br>
+
 
