@@ -37,4 +37,10 @@ https://developer.android.com/studio/releases/platform-tools
 <br>
 <br>
 <br>
+當adb連接時沒有抓到裝置，請先用以下指令排除<br>
+adb kill-server<br>
+adb devices<br>
+<br>
+<br>
+<br>
 
