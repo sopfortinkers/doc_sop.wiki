@@ -8,7 +8,7 @@ Case 1: 如何修改廠內站名 <br>
 TE需要修改如下檔案<br>
 主測試目錄下有個 ComSfisTool.dll.config，需修改 <add key="目前站名" value="對應站名" <br>
 
-EX:<br>
+EX:
 <add key="目前站名" value="對應站名"/> <br>
 目前站名="BMMI-1"<br>
 目前站名="PF21"<br>
