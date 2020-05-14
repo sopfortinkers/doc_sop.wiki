@@ -1,6 +1,7 @@
 ### Q & A:
 
-站名修改因素:
+Case 1: 如何修改廠內站名 <br>
+站名修改因素: <br>
 因應SFIS針對不同的project需要對應不同的mapping rule所提供的命名規則，按照EMS廠提出的mapping rule去對照test flow內的順序來命名<br>
 <br>
 程式端站名不變，只修改SFIS對應的站名稱，以解耦的方式去運行<br>
