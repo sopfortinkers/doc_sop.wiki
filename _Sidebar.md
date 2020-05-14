@@ -11,3 +11,4 @@
 ## 除錯
 * [putty](https://github.com/sopfortinkers/doc_sop/wiki/putty)
 * [error code](https://github.com/sopfortinkers/doc_sop/wiki/error-code)
+* [Q&A](https://github.com/sopfortinkers/doc_sop/wiki/QA)
