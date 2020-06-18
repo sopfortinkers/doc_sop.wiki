@@ -1,6 +1,6 @@
 ### Error code table
 
-update date: 20200504
+update date: 20200610
 <br>
 <br>
 
@@ -31,8 +31,6 @@ update date: 20200504
 | 1130 | IO_PANEL | detect panel fail |
 | 1135 | IO_WIFI | detect wifi/bt module fail |
 | 1140 | IO_DEVICE | detect device fail |
-| 1145 | IO_TPU | detect tpu fail |
-| 1150 | IO_PTB | detect ptb config fail |
 | 1200 | ETHERNET_LIGHT_FAIL | incorrect light display on ethernet |
 | 1201 | ETHERNET_PING_FAIL | device ping host fail |
 | 1250 | USB_SPEED_FAIL | usb speed fail |
@@ -62,7 +60,6 @@ update date: 20200504
 | 1851 | OTG_B_FAIL | otg back side fail |
 | 1852 | OTG_OFF_FAIL | adb check fail |
 | 1900 | HDMI_FAIL | op check hdmi fail |
-| 1901 | HDMI_IO_FAIL | detect hdmi fail |
 | 1950 | GPIO_FAIL | 40 pin gpio test fail |
 | 2000 | VOLTAGE_3V_NONE | get 3v voltage fail |
 | 2001 | VOLTAGE_3V_FAIL | incorrect 3v voltage |
@@ -70,7 +67,7 @@ update date: 20200504
 | 2003 | VOLTAGE_5V_FAIL | incorrect 5v voltage |
 | 2050 | RTC_FAIL | rtc fail |
 | 2051 | RTC_CONNECT_FAIL | detect device fail |
-| 2052 | RTC_BOOT_TIME_FAIL | check boot time more than 1~2 minute |
+| 2052 | RTC_BOOT_FAIL | check boot time more than 1~2 minute |
 | 2100 | PIN_START | detect device fail |
 | 2101 | PIN_SUSPEND_FAIL | suspend test fail |
 | 2102 | PIN_RESUME_FAIL | detect device fail after resume |
@@ -95,11 +92,6 @@ update date: 20200504
 | 5011 | RS485_FAIL | rs485 test fail |
 | 5012 | PCIE_LAN_FAIL | pcie_lan test fail |
 | 5013 | DIO_FAIL | dio test fail |
-| 5014 | TS_AUDIO_OTP_FAIL | tinker_s otp size less than spec |
-| 5015 | TS_AUDIO_FW_VER_FAIL | tinker_s update fw fail |
-| 5016 | TS_AUDIO_OTP_UPDATE_FAIL | tinker_s fw version incorrect |
-| 5017 | OTP_SIZE_FAIL | tinker_s fw incorrect, otp size less than lower limit |
-| 5018 | RELAY_BOARD_COM_FAIL | get relay board com port fail |
 | 9000 | SN_LEN_FAIL | incorrect sn length |
 | 9001 | ADB_SSH_FAIL | connect device fail |
 | 9002 | LOG_COPY_FAIL | copy test log file fail |
