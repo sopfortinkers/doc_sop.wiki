@@ -133,7 +133,7 @@ update date: 20200901
 | 5073 | EYE_COPY_PIC_FAIL | copy picture to host fail |
 | 5074 | EYE-1_PIC_SIZE_FAIL | pic1 size less than 30000 |
 | 5075 | EYE-2_PIC_SIZE_FAIL | pic2 size less than 30000 |
-| 5076 | EYE_CHECK_FAIL | pic1 equals pic2 |
+| 5076 | EYE_CHECK_FAIL | pic1 not equals pic2 |
 | 5077 | EYE_AUTHORIZE_FAIL | eye authorize fail |
 | 5078 | EYE_TEST_FAIL | eye test fail |
 | 9000 | SN_LEN_FAIL | incorrect sn length |
