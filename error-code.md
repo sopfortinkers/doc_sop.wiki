@@ -11,6 +11,7 @@ update date: 20200901
 | 1001 | EEPROM_SN_NOT_EQUAL | input sn is not equal with eeprom sn |
 | 1002 | FUSE_SN_INCORRECT_LEN | incorrect sn length |
 | 1003 | FUSE_SN_NOT_EQUAL | input sn is not equal with fuse sn |
+| 1004 | INCORRECT_SN_FORMAT | incorrect sn format ^162466.*051& |
 | 1005 | EEPROM_MAC_INCORRECT_LEN | incorrect mac length |
 | 1006 | EEPROM_MAC_ETH0_NOT_EQUAL | eeprom mac is not equal with eht0 mac |
 | 1007 | EEPROM_MAC_NOT_EQUAL_INPUT | eeprom mac is not equal with input mac |
@@ -38,6 +39,9 @@ update date: 20200901
 | 1145 | IO_TPU | detect tpu fail |
 | 1150 | IO_PTB | detect ptb config fail |
 | 1155 | IO_TPM | detect tpm fail |
+| 1156 | IO_EAR_FAIL | detect microsoft ear som fail |
+| 1157 | IO_EYE_FAIL | detect microsoft eye som fail |
+| 1158 | IO_OTG_TOP_FAIL | detect otg top side fail |
 | 1200 | ETHERNET_LIGHT_FAIL | incorrect light display on ethernet |
 | 1201 | ETHERNET_PING_FAIL | device ping host fail |
 | 1202 | ETHERNET_IPERF3_FAIL | lan recevier/sender bandwidth less than 800 Mbits/sec |
@@ -57,6 +61,7 @@ update date: 20200901
 | 1402 | AUDIO_REC_FAIL | op check audio record fail |
 | 1450 | CAMERA_PICTURE_FAIL | detect camera picture fail |
 | 1451 | CAMERA_OP_FAIL | op check cmaera fail |
+| 1452 | CAMERA_QRCODE_FAIL | decode jpg qrcode fail |
 | 1500 | FAN_OP_FAIL | op check fan fail |
 | 1550 | DDR_S_FAIL | incorrect ddr size |
 | 1551 | DDR_INFO_FAIL | unknow ddr info |
@@ -101,6 +106,7 @@ update date: 20200901
 | 2150 | UBOOT_FAIL | fastboot check uboot status fail |
 | 2152 | FLASH_IMAGE_FAIL | check flash image fail |
 | 2154 | FASTBOOT_FAIL | check fastboot device fail |
+| 2155 | WAIT_BOOT_FAIL | wait device boot time out |
 | 2220 | Thermal_FAIL | get thermal fail |
 | 5000 | NPU_IO | detect npu device fail |
 | 5001 | NPU_DDR_F_FAIL | incorrect npu ddr frequency |
@@ -122,6 +128,10 @@ update date: 20200901
 | 5019 | LED_BUTTON_FAIL | detect led module's button fail |
 | 5020 | FUSE_SOC_FAIL | fuse soc and reboot timeout fail |
 | 5021 | FUSE_SOC_NE_FAIL | read fuse soc result not equal predefine value |
+| 5022 | MFG_DATA_FAIL | get empty data in mfg json log |
+| 5023 | WRITE_EMMC_FUSE_FAIL | write emmc fuse fail |
+| 5024 | READ_EMMC_FUSE_FAIL | Read emmc fuse fail |
+| 5025 | MACHINE_ID_FAIL | create new machine id fail |
 | 5050 | EAR_SN_FAIL | ear sn length incorrect |
 | 5051 | EAR_FW_FAIL | ear fw is not REV=2.00 |
 | 5052 | EAR_AUTHORIZE_FAIL | ear authorize fail |
@@ -150,3 +160,4 @@ update date: 20200901
 | 9011 | NETWORK_FAIL | ping baidu fail |
 | 9012 | EAR_EYE_AUTHORIZE_FAIL | ear/eye authorize fail |
 | 9013 | LAN_AGING_FAIL | empty log, maybe device crash |
+
