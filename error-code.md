@@ -1,6 +1,6 @@
 ### Error code table
 
-update date: 20200901
+update date: 20200930
 <br>
 <br>
 
